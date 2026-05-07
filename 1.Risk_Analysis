@@ -1,0 +1,8 @@
+projeto-semantix/
+│
+├── dados/
+│   ├── ocorrencias.csv
+│   ├── recomendacoes.csv
+│
+├── notebook/
+│   └── analise.ipynb
